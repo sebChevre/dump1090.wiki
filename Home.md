@@ -11,12 +11,36 @@ SDR is an acronym (still one ...) meaning "Software Defined Radio" or Radio Soft
 * [**"SCO-1090-MCX" Antenna**](https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/67120) (1090 MHz), 3 m Cable, MCX Plug for ADS-B USB Dongle
 * **Raspberry PI**, version 2 min
 
-## Installation
+## Installation on Raspberry PI
 It is necessary at first to uninstall the "PulseAudio" package:
 >     sudo apt-get remove --purge pulseaudio 
 >     sudo apt-get autoremove 
 >     rm -rf /home/pi/.asoundrc /home/pi/.pulse
 
+
+The next step is to "black-list" the TNT Tuner drivers so that the basic function is disabled when the key is inserted.
+This operation is carried out simply by editing (or creating) a file in the following way:
+>    sudo nano /etc/modprobe.d/raspi-blacklist.conf
+
+And by adding the following lines:
+>    # desactivation des drivers par defaut du dongle RTL
+>    blacklist dvb_usb_rtl28xxu
+>    blacklist rtl_2832
+>    blacklist rtl_2830
+
+### Installation RTL-SDR Software
+>    sudo apt-get install git build-essential cmake libusb-1.0-0-dev
+>    sudo git clone git://git.osmocom.org/rtl-sdr.git
+>    cd rtl-sdr
+>    sudo mkdir build
+>    cd build
+>    sudo cmake .. -DINSTALL_UDEV_RULES=ON
+>    make
+>    sudo make install
+>    sudo ldconfig
+
+Then reboot:
+>    sudo reboot
 
 ## Schéma logique
 ![](https://www.lucidchart.com/publicSegments/view/0703d871-9565-442d-aec9-86ed37c67c6d/image.png)
