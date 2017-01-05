@@ -11,5 +11,11 @@ SDR is an acronym (still one ...) meaning "Software Defined Radio" or Radio Soft
 * [**"SCO-1090-MCX" Antenna**](https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/67120) (1090 MHz), 3 m Cable, MCX Plug for ADS-B USB Dongle
 * **Raspberry PI**, version 2 min
 
+## Installation
+It is necessary at first to uninstall the "PulseAudio" package:
+`sudo apt-get remove --purge pulseaudio
+sudo apt-get autoremove
+rm -rf /home/pi/.asoundrc /home/pi/.pulse`
+
 ## Schéma logique
 ![](https://www.lucidchart.com/publicSegments/view/0703d871-9565-442d-aec9-86ed37c67c6d/image.png)
