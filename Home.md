@@ -13,9 +13,9 @@ SDR is an acronym (still one ...) meaning "Software Defined Radio" or Radio Soft
 
 ## Installation
 It is necessary at first to uninstall the "PulseAudio" package:
-> sudo apt-get remove --purge pulseaudio 
-> sudo apt-get autoremove 
-> rm -rf /home/pi/.asoundrc /home/pi/.pulse
+>     sudo apt-get remove --purge pulseaudio 
+>     sudo apt-get autoremove 
+>     rm -rf /home/pi/.asoundrc /home/pi/.pulse
 
 
 ## Schéma logique
