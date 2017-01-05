@@ -7,7 +7,7 @@ ADS-B is an acronym meaning "Automatic Dependent Surveillance - Broadcast". It i
 SDR is an acronym (still one ...) meaning "Software Defined Radio" or Radio Software. Traditionally a radio receiver is indeed made up of a lot of electronics (oscillators, filters ....) Making it possible to realize the different treatments necessary to listen to the signals on a loudspeaker. A so-called "software" radio restricts the electronics to the strict minimum, namely the digitization of the signals by an analog-digital converter and delegates all other processing (filtering, demodulation ...) to the Software.
 
 ## Components
-* **"Diamond Crown" USB-Dongles**, With its integrated circuits RTL2832 and R820T which offer maximum sensitivity with an optimum range.
+* [**"Diamond Crown" USB-Dongles**](https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/53200), With its integrated circuits RTL2832 and R820T which offer maximum sensitivity with an optimum range.
 * [**"SCO-1090-MCX" Antenna**](https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/67120) (1090 MHz), 3 m Cable, MCX Plug for ADS-B USB Dongle
 
 ## Schéma logique
