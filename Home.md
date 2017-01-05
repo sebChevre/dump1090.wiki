@@ -59,5 +59,12 @@ If everything goes well you should see something like this:
 >     
 >     Reading samples in async mode...
 
+## Installation dump1090
+>     pi@raspberrypi ~ $ git clone https://github.com/antirez/dump1090.git
+>     pi@raspberrypi ~ $ cd dump1090/
+>     pi@raspberrypi ~/dump1090 $ make
+>     pi@raspberrypi ~/dump1090 $ chmod +x dump1090
+
+
 ## Schéma logique
 ![](https://www.lucidchart.com/publicSegments/view/0703d871-9565-442d-aec9-86ed37c67c6d/image.png)
