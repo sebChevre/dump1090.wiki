@@ -8,7 +8,7 @@ SDR is an acronym (still one ...) meaning "Software Defined Radio" or Radio Soft
 
 ## Components
 * **"Diamond Crown" USB-Dongles**, With its integrated circuits RTL2832 and R820T which offer maximum sensitivity with an optimum range.
-* **"SCO-1090-MCX" Antenna for 1090 MHz**
+* 
 
 ## Schéma logique
 ![](https://www.lucidchart.com/publicSegments/view/0703d871-9565-442d-aec9-86ed37c67c6d/image.png)
