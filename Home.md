@@ -20,27 +20,27 @@ It is necessary at first to uninstall the "PulseAudio" package:
 
 The next step is to "black-list" the TNT Tuner drivers so that the basic function is disabled when the key is inserted.
 This operation is carried out simply by editing (or creating) a file in the following way:
->    sudo nano /etc/modprobe.d/raspi-blacklist.conf
+>     sudo nano /etc/modprobe.d/raspi-blacklist.conf
 
 And by adding the following lines:
->    # desactivation des drivers par defaut du dongle RTL
->    blacklist dvb_usb_rtl28xxu
->    blacklist rtl_2832
->    blacklist rtl_2830
+>     # desactivation des drivers par defaut du dongle RTL
+>     blacklist dvb_usb_rtl28xxu
+>     blacklist rtl_2832
+>     blacklist rtl_2830
 
 ### Installation RTL-SDR Software
->    sudo apt-get install git build-essential cmake libusb-1.0-0-dev
->    sudo git clone git://git.osmocom.org/rtl-sdr.git
->    cd rtl-sdr
->    sudo mkdir build
->    cd build
->    sudo cmake .. -DINSTALL_UDEV_RULES=ON
->    make
->    sudo make install
->    sudo ldconfig
+>     sudo apt-get install git build-essential cmake libusb-1.0-0-dev
+>     sudo git clone git://git.osmocom.org/rtl-sdr.git
+>     cd rtl-sdr
+>     sudo mkdir build
+>     cd build
+>     sudo cmake .. -DINSTALL_UDEV_RULES=ON
+>     make
+>     sudo make install
+>     sudo ldconfig
 
 Then reboot:
->    sudo reboot
+>     sudo reboot
 
 ## Schéma logique
 ![](https://www.lucidchart.com/publicSegments/view/0703d871-9565-442d-aec9-86ed37c67c6d/image.png)
