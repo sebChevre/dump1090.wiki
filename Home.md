@@ -1,3 +1,4 @@
+# Introduction
 ## ADSB Signals
 You will be able very easily and for a modest cost (about fifteen euros - except Raspberry -) to catch the positioning signals emitted by the planes which pass over your head 'To 400 km in the neighborhoods!).
 
@@ -6,10 +7,13 @@ ADS-B is an acronym meaning "Automatic Dependent Surveillance - Broadcast". It i
 ## SDR
 SDR is an acronym (still one ...) meaning "Software Defined Radio" or Radio Software. Traditionally a radio receiver is indeed made up of a lot of electronics (oscillators, filters ....) Making it possible to realize the different treatments necessary to listen to the signals on a loudspeaker. A so-called "software" radio restricts the electronics to the strict minimum, namely the digitization of the signals by an analog-digital converter and delegates all other processing (filtering, demodulation ...) to the Software.
 
+
+
+# Installation
 ## Components
 * [**"Diamond Crown" USB-Dongles**](https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/53200), With its integrated circuits RTL2832 and R820T which offer maximum sensitivity with an optimum range.
 * [**"SCO-1090-MCX" Antenna**](https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/67120) (1090 MHz), 3 m Cable, MCX Plug for ADS-B USB Dongle
-* **Raspberry PI**, version 2 min
+* **Raspberry PI**, version 2 minima
 
 ## Installation on Raspberry PI
 It is necessary at first to uninstall the "PulseAudio" package:
@@ -59,7 +63,7 @@ If everything goes well you should see something like this:
 >     
 >     Reading samples in async mode...
 
-## Installation dump1090
+### [Installation dump1090](https://github.com/antirez/dump1090)
 >     pi@raspberrypi ~ $ git clone https://github.com/antirez/dump1090.git
 >     pi@raspberrypi ~ $ cd dump1090/
 >     pi@raspberrypi ~/dump1090 $ make
